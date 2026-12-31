@@ -1,5 +1,5 @@
 import { test, type Page } from "@playwright/test";
-import dotenv from "dotenv"; //npm install dotenv npm install -D @playwright/test need to be installed for this to work
+import dotenv from "dotenv"; //npm install dotenv npm install -D @playwright/test need to be installed for this to work.
 
 dotenv.config({path: "./configuration/.env",override: true,});
 
